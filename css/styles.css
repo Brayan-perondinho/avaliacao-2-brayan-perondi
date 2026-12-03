@@ -123,8 +123,16 @@ textarea:focus-visible {
 }
 .cartoes {
   display: flex;
-  flex-wrap: nowrap;
+  flex-wrap: wrap;
   /* A COMPLETAR: organização, alinhamento e espaçamento conforme o enunciado. */
+  gap: 20px;
+  justify-content: center;
+  align-items:baseline;
+  align-content: stretch;
+  
+ 
+ 
+  
 }
 .cartao {
   width: 280px;
@@ -135,8 +143,9 @@ textarea:focus-visible {
   background: #fff;
   border: 1px solid var(--borda);
   border-radius: 14px;
+  
 }
-.numero {
+.numero{
   color: var(--azul);
   font-size: 13px;
   font-weight: 700;
