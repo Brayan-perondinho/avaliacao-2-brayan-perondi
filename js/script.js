@@ -18,10 +18,10 @@ function alterarModo(modo) {
         texto = "Produção: disponibilize a versão aprovada para os usuários.";
         botaoSelecionado = botaoProducao;
         imagem.src = "img/producao.svg";
-        imagem.alt = botaoProducao;
+        imagem.alt = bo;
     }
 
-    mensagem.textContent += " " + texto;
+    mensagem.textContent = " " + texto;
     botaoSelecionado.classList.add("ativo");
 
     // A COMPLETAR: atualizar a imagem e seu texto alternativo conforme o modo.
