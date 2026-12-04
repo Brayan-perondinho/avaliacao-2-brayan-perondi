@@ -85,41 +85,43 @@
           </p>
           <!-- A COMPLETAR: construir o formulário com os seis campos e o botão de envio. -->
           <!-- Os estilos .formulario, .campo e .enviar já estão disponíveis no CSS. -->
-          <form action="#titulo-solicitacao" method="get">
+          
+         <form class="formulario" action="#titulo-solicitacao" method="get">
 
-            <label for="responsavel">Nome do responsável</label>
-            <br>
-            <input type="text" id="responsavel" name="responsavel" required>
-            <br>
-            <label for="email">E-mail de contato</label>
-            <br>
-            <input type="email" id="email" name="email" required>
-            <br>
-            <label for="quantidade">Quantidade de instâncias</label>
-            <br>
-            <input type="number" id="quantidade" name="quantidade" min="1" max="10" step="1" required>
-            <br>
-            <label for="data">Data de início desejada</label>
-            <br>
-            <input type="date" id="data" name="data" required>
-            <br>
-            <label for="ambiente">Ambiente da aplicação</label>
-            <br>
-            <select id="ambiente" name="ambiente" required>
-                <option value="">Selecione um ambiente</option>
-                <option value="Desenvolvimento">Desenvolvimento</option>
-                <option value="Homologação">Homologação</option>
-                <option value="Produção">Produção</option>
-            </select>
-            <br>
-            <label for="descricao">Descrição da solicitação (opcional)</label>
-            <br>
-            <textarea id="descricao" name="descricao" rows="5"></textarea>
-            <br>
+            <label class="campo">
+                Nome do responsável
+                <input type="text" id="responsavel" name="responsavel" required>
+            </label>
+            <label class="campo">
+                E-mail de contato
+                <input type="email" id="email" name="email" required>
+            </label>
+            <label class="campo">
+                Quantidade de instâncias
+                <input type="number" id="quantidade" name="quantidade" min="1" max="10" step="1" required>
+            </label>
+            <label class="campo">
+                Data de início desejada
+                <input type="date" id="data" name="data" required>
+            </label>
+            <label class="campo">
+                Ambiente da aplicação
+                <select id="ambiente" name="ambiente" required>
+                    <option value="">Selecione um ambiente</option>
+                    <option value="Desenvolvimento">Desenvolvimento</option>
+                    <option value="Homologação">Homologação</option>
+                    <option value="Produção">Produção</option>
+                </select>
+            </label>
+            <label class="campo">
+                Descrição da solicitação (opcional)
+                <textarea id="descricao" name="descricao" rows="5"></textarea>
+            </label>
+            <button class="enviar" type="submit">
+                Enviar solicitação
+            </button>
 
-            <button type="submit">Enviar solicitação</button>
-
-        </form>
+          </form>
             
         </div>
       </section>
@@ -129,3 +131,4 @@
     </footer>
   </body>
 </html>
+
